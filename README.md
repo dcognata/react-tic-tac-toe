@@ -1,8 +1,7 @@
 # react-tic-tac-toe
 
 ```shell
-$ yarn start # start app
-$ yarn build # build app
-$ yarn test  # test app
-$ yarn eject # eject app
+yarn start        # Dev server (localhost:3000)
+yarn build        # Production build
+yarn test         # Run tests (jsdom environment)
 ```
